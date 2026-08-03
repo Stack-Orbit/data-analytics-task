@@ -1,0 +1,42 @@
+====================================================================
+Project: Market Sentiment & Execution Edge Quantitative Analysis
+====================================================================
+
+DESCRIPTION
+-----------
+The Python script for quantitative research in this project examines the intersection of behavioral finance and the execution process in high-frequency trading. It does so by combining subjective market sentiment, as indicated by the Bitcoin Fear & Greed Index, with objective trader execution data from the Hyperliquid exchange, in order to identify behavioral advantages, capital efficiency measures, and directional biases in different market conditions.
+
+FILES INCLUDED
+--------------
+script.py: This is the main Python script which contains the analysis pipeline.
+fear_greed_index.csv: Daily Bitcoin Fear and Greed Index dataset (Input).
+* historical_data.csv      : Hyperliquid high-frequency trader execution dataset (Input).
+* final_quant_report.png   : Data visualization grid (Output).
+
+PREREQUISITES
+-------------
+The script needs Python 3.7 or a later version together with the following data science libraries:
+* pandas
+* numpy
+* scipy
+* matplotlib
+* seaborn
+
+To install the required dependencies, execute the following command in your terminal:
+pip install pandas numpy scipy matplotlib seaborn
+
+USAGE INSTRUCTIONS
+------------------
+Make sure that your Python script, `fear_greed_index.csv`, and `historical_data.csv` all end up in the same working directory.
+2. Execute the script using your terminal or command prompt:
+   python script.py
+3. The script will carry out the quantitative pipeline and produce the statistical summaries, together with the Kruskal-Wallis/ANOVA variance results and Chi-Square hypothesis testing, and send them directly to the console.
+4. When finished, a 4-panel quantitative data visualization grid called `final_quant_report.png` will be created and saved in your current folder.
+
+PIPELINE STAGES
+---------------
+1. In the area of data engineering and methodology, the execution and sentiment datasets are cleaned, normalized, and merged using standardized timestamps on a daily basis.
+2. Descriptive and behavioural analytics: Computes the average position sizing, the total fees, the win rates, and the true PnL distributions, with the distributions being separated by sentiment regime.
+3. When carrying out significance testing, non-parametric and parametric variance tests are applied in order to statistically verify the observed structural edges.
+4. Trader Segmentation & Alpha Mining: Groups traders into four performance levels and separates profits from long and short trades.
+5. Data Visualisations: Presents a full visual grid showing details on capital efficiency, the win rates of traders by tier, and the breakdown of directional edge.
